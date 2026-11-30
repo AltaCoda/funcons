@@ -1,5 +1,7 @@
 # Funcons
 
+[![Contributing with AI? Use Bench47](https://bench47.com/gh/altacoda/funcons/badge.svg)](https://bench47.com/p/altacoda/funcons/)
+
 Procedurally generated icons for anything with an ID: small abstract artworks in three visual
 families, drawn from a config you store instead of an image. Generation is
 synchronous and local, with no network, canvas or image assets. The core has no
